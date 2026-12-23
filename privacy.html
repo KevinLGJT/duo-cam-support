@@ -1,43 +1,94 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Duo Cam — Privacy Policy</title>
-<style>body{max-width:760px;margin:64px auto;padding:0 24px;font:17px/1.7 system-ui,sans-serif;color:#20242a;background:#fafafa}h1,h2{line-height:1.25}h1{font-size:38px}h2{margin-top:36px}a{color:#1765c1}nav,footer{font-size:14px;color:#626b75}li{margin:8px 0}</style>
-<nav><a href="index.html">Duo Cam Support / 技术支持</a></nav>
+<title>Duo Cam — Privacy Policy / 隐私政策</title>
+<style>
+body{max-width:740px;margin:clamp(24px,6vw,64px) auto;padding:0 22px;font:17px/1.7 system-ui,sans-serif;color:#20242a;background:#fafafa}
+h1,h2,h3{line-height:1.25;margin:1.6em 0 .5em}h1,#zh-title{font-size:clamp(30px,5vw,38px);margin-top:.8em}h2,h3{font-size:23px}
+a{color:#165da9;text-underline-offset:3px}nav,footer,.date{font-size:15px;color:#545d69}nav,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+section,footer{border-top:1px solid #ccd2d9;margin-top:44px;padding-top:24px}ul{padding-left:1.3em}li{margin:10px 0}p{margin:.8em 0}
+</style>
+</head>
+<body>
+<nav id="en"><a href="index.html">Duo Cam Support</a><a href="#zh" lang="zh-Hans">中文隐私政策 ↓</a></nav>
+<main>
 <h1>Privacy Policy</h1>
-<p>Effective date: November 11, 2026. This policy applies to Duo Cam - Dual Camera, published by guangjun liao.</p>
-<h2>Camera content and on-device processing</h2>
-<p>Duo Cam processes camera images, recorded audio and selected photos on your device to provide photography, video, portrait effects and pose-reference tools. Captured media is saved to your photo library when you choose to save it. The app does not automatically upload your photo library to the developer.</p>
-<p>Portrait and pose tools may use Apple Vision to detect faces, facial landmarks, people and segmentation masks on the device. These results are used to render effects and composition guides; they are not used to identify you or build a face-recognition profile. The developer does not receive or retain face or body analysis data. Saved or intentionally shared media may contain the resulting visual effects.</p>
-<h2>Permissions and location</h2>
+<p class="date">Effective December 23, 2026 · Duo Cam - Dual Camera · Published by guangjun liao</p>
+<p>You can use Duo Cam without creating an account. The app has no ads or cross-app tracking. Duo Cam does not automatically upload your photos or videos to the developer. The developer does not operate an analytics service that receives your camera content, location or face and body analysis.</p>
+
+<h2>Camera, microphone and motion</h2>
+<p>Duo Cam uses the camera for previews, photos and video. It uses the microphone for sound in videos, Live Photos and live streams. Tilt and rotation readings help orient the camera, display the level and guide panorama capture.</p>
+<p>Portrait effects, pose guides and gesture controls can use Apple Vision on your device to detect people, outlines, faces, facial landmarks and hand positions. A chosen hand gesture can trigger a photo or start or stop recording. Duo Cam does not use this analysis to identify you or build a facial recognition profile. The developer does not receive these results.</p>
+
+<h2>Photos and the Pose Library</h2>
 <ul>
-<li><strong>Camera:</strong> photography, video capture and live camera preview.</li>
-<li><strong>Microphone:</strong> recording sound for video and enabled streaming features.</li>
-<li><strong>Photos:</strong> saving and viewing media and selecting reference images.</li>
-<li><strong>Location, while using the app:</strong> optionally adding the capture location to saved photos and videos. Location tags may accompany media you later share.</li>
-<li><strong>Local network and nearby connections:</strong> discovering and connecting to camera/controller devices and local streaming receivers.</li>
+<li>With your permission, Duo Cam saves captures to Photos and lets you browse, edit, share and delete media. Photos may download items from iCloud or sync changes according to your system settings. Saved images and videos can include visual effects you applied.</li>
+<li>When you import a pose, Duo Cam keeps a separate copy of the reference image, cutouts, outlines, thumbnails and positioning settings on your device. The guide appears in the preview only. To remove an imported reference, open <strong>Pose Library</strong>, tap <strong>Edit</strong>, select it and tap <strong>Delete</strong>. The original in Photos stays in place. Deleting the original in Photos does not remove the app’s copy.</li>
+<li>If a video cannot be saved to Photos, Duo Cam may keep the video and any capture location in its local storage to retry the save. After a successful retry, the video moves to Photos and the app removes the temporary location record.</li>
 </ul>
-<p>You can change permissions in iOS Settings. Denying a permission can limit the feature that needs it.</p>
-<h2>Connections you start</h2>
-<p>When you enable nearby camera control, live preview and control messages are exchanged with the device you connect to. When you start live streaming, media is sent to the server you configure. Streaming configuration and keys are stored using the device Keychain. These destinations may be operated by you or a third party; their privacy and retention practices apply to the content they receive. The developer does not operate a relay or media-storage service for these features.</p>
-<h2>Optional tips and local settings</h2>
-<p>Apple processes optional consumable tips through in-app purchase. The app receives product and transaction information and may send the App Store receipt to Apple for verification. Transaction records and settings are stored locally to process purchases and manage tip prompts. The developer does not receive your payment-card details. Tips do not create a subscription or unlock camera features.</p>
-<h2>Tracking, retention and your choices</h2>
-<p>The app does not include advertising or cross-app tracking, and does not require a developer account. The developer does not operate an analytics service that receives your camera content, location or face analysis. Apple may process App Store purchases and platform diagnostics under its own settings and privacy policy.</p>
-<p>Delete saved media through Photos and its Recently Deleted album. Removing Duo Cam removes its app-container data; media in Photos and some system-managed records, including Keychain items and Apple purchase history, may remain. Stop a connection or stream to stop that transmission. Content already received by another device or service is controlled by that recipient.</p>
+
+<h2>Location and place names</h2>
+<p>If you allow location access while using Duo Cam, the app can periodically request your location while the camera is open and attach it to new photos and videos. You can turn this off in Settings. This does not remove existing location tags. Check the location included with media before sharing it.</p>
+<p>When you view an item that already has a location, Duo Cam may ask Apple’s location service to look up a place name from its coordinates. This can use the network, even if you have turned off location tagging for new captures.</p>
+
+<h2>Nearby camera control</h2>
+<p>Local network access lets compatible devices find one another. When you enable the Camera role, nearby devices may see the device name provided by iOS and a temporary discovery ID before pairing. During pairing, devices can exchange names and public keys. For compatible peer connections, Duo Cam stores its identity key and trusted peers’ public keys in the device Keychain.</p>
+<p>The connected devices exchange a live video preview, camera and lens identifiers, capture settings, status and control messages. Captures stay on the camera device. While camera control is enabled, trusted devices can reconnect after an interruption or when you return to the app. Choose <strong>Turn off camera control</strong> to end the session and stop automatic reconnection. This leaves saved pairing information in place.</p>
+
+<h2>Live streaming</h2>
+<p>Saving a stream profile or starting a stream stores the server address, stream key and stream settings in the device Keychain. A stream sends video and, unless muted, audio to the RTMP or RTMPS server you specify. This can be a local receiver or a third-party service. The developer does not operate a relay for streaming or nearby camera control.</p>
+<p>If the network drops, Duo Cam may retry. When you move the app to the background, it may briefly send a muted standby image before pausing. The app saves a pending resume flag locally and may resume streaming when the camera is ready after you return. Tap <strong>End live</strong> to stop streaming and cancel automatic resumption. This leaves the saved profile in place. You can replace it by saving new settings or revoke the key with your streaming provider. The receiving device or streaming provider controls any content it has already received under its own privacy and retention practices.</p>
+
+<h2>Optional tips and settings</h2>
+<p>Apple processes the five optional, repeatable tips as consumable in-app purchases. Duo Cam receives product and transaction information and may send the receipt to Apple for verification. The app stores transaction identifiers, capture counts and reminder preferences locally to avoid counting a tip twice and to space out reminders. It also remembers camera settings. Tips do not unlock features or start a subscription. The developer does not receive your payment card details.</p>
+
+<h2>Your choices and deletion</h2>
+<p>Review permissions in your device’s Settings. Turning off a permission may limit the features that use it. Manage saved photos and videos in Photos, including its Recently Deleted album. Deleting Duo Cam removes its app-container data. Media in Photos, Keychain items, system pairing records and Apple purchase history may remain. Apple handles purchases, iCloud and platform diagnostics under its own settings and privacy policy.</p>
+
 <h2>Support and this website</h2>
-<p>If you contact us through <a href="https://github.com/KevinLGJT/duo-cam-support/issues">GitHub Issues</a>, we can see the information you choose to submit. Issues are public, so do not post sensitive information. This support website is hosted by GitHub Pages; GitHub handles website requests and support submissions under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
-<p>Use the support link for questions about this policy. Changes will be posted here with an updated effective date.</p>
-<section lang="zh-Hans">
-<h2>隐私政策（中文）</h2>
-<p>生效日期：2026 年 11 月 11 日。适用于 guangjun liao 发布的 Duo Cam - Dual Camera。</p>
-<p>相机画面、录音、所选照片、人像效果与姿势参考在设备上处理。你选择保存时，照片和视频进入系统相册。App 不会自动将相册上传给开发者。人脸、面部特征点、人体和分割结果仅用于本机效果与构图，不用于身份识别，开发者不会接收或保存这些分析数据。</p>
-<p>相机用于拍摄和预览；麦克风用于需要声音的录像或直播；相册用于保存、查看和选取素材；可选位置权限用于将拍摄地点写入照片或视频；本地网络和附近连接用于相机遥控及直播接收设备。你可在 iOS 设置中管理这些权限。分享媒体时，其中的位置标签也可能被分享。</p>
-<p>你主动连接附近设备时，预览及控制消息会发送给该设备；主动开始直播时，媒体发送到你设置的服务器。直播配置和密钥通过设备钥匙串保存。接收方的隐私和保存规则适用于其收到的内容，开发者不提供媒体中转或云端存储服务。</p>
-<p>五档自愿打赏由 Apple 内购处理。App 接收商品和交易信息，可向 Apple 验证收据，并在本机保存交易与提示设置。开发者不会收到银行卡资料。打赏不是订阅，也不解锁相机功能。</p>
-<p>App 不含广告或跨 App 跟踪，无需注册开发者账号。开发者不运营接收相机内容、位置或人脸分析的统计服务。Apple 按自身设置和政策处理购买及平台诊断信息。删除 App 会移除其容器数据，但系统相册、钥匙串或 Apple 购买记录可能保留。照片可在系统相册及「最近删除」中删除；停止连接或直播会停止继续传输，已发送内容由接收方管理。</p>
-<p>支持网站由 GitHub Pages 托管。通过 <a href="https://github.com/KevinLGJT/duo-cam-support/issues">GitHub Issues</a>联系时，你主动提交的信息会对外公开，请勿发布敏感资料。GitHub 按其隐私政策处理网站请求和支持信息。政策变更将在本页更新。</p>
+<p>For help or questions about this policy, use <a href="https://github.com/KevinLGJT/duo-cam-support/issues">GitHub Issues</a>. Your submissions are public and visible to the developer. Please omit personal media, location details, passwords, stream keys and payment information. GitHub Pages hosts this site. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> covers website requests and support submissions. Policy changes will appear here with a new effective date.</p>
+
+<section id="zh" lang="zh-Hans" aria-labelledby="zh-title">
+<nav><a href="index.html#zh">Duo Cam 技术支持</a><a href="#en" lang="en">English ↑</a></nav>
+<h2 id="zh-title">隐私政策</h2>
+<p class="date">2026 年 12 月 23 日生效 · 适用于 guangjun liao 发布的 Duo Cam - Dual Camera</p>
+<p>无需注册账号即可使用 Duo Cam。App 不含广告，不进行跨 App 跟踪。App 不会自动将照片或视频上传给开发者。开发者不运营接收你拍摄的内容、位置或人脸与人体分析结果的统计服务。</p>
+
+<h3>相机、麦克风与运动数据</h3>
+<p>Duo Cam 使用相机预览、拍照和录像，使用麦克风为视频、实况照片和直播采集声音。设备的倾斜和转动数据用于判断拍摄方向、显示水平仪和引导全景拍摄。</p>
+<p>人像效果、姿势参考和手势控制可通过设备上的 Apple Vision 检测人物、轮廓、人脸、面部特征点及手部姿势。你选定的手势可触发拍照、开始或停止录像。App 不用这些结果识别个人身份或建立人脸识别档案，开发者也不会收到这些分析结果。</p>
+
+<h3>系统相册与姿势库</h3>
+<ul>
+<li>获得授权后，Duo Cam 可将拍摄内容保存到系统相册，供你浏览、编辑、分享或删除。系统「照片」App 可能根据你的设置从 iCloud 下载素材或同步更改。保存的照片和视频可能包含你应用的视觉效果。</li>
+<li>导入姿势时，App 会在本机单独保存参考图副本、人物抠图、轮廓、缩略图和位置调整设置。参考图只在取景预览中显示。要移除导入的参考图，请进入「姿势库」，轻点「编辑」，选中后轻点「删除」。这不会删除系统相册中的原图。在系统相册删除原图也不会移除姿势库中的副本。</li>
+<li>如果视频未能存入系统相册，App 可能在本机保留视频及已有的拍摄位置，以便重试。保存成功后，视频移入系统相册，App 会移除临时位置记录。</li>
+</ul>
+
+<h3>拍摄位置与地名查询</h3>
+<p>如果你允许 Duo Cam 在使用期间访问位置，App 可在相机打开时定期获取位置，并将拍摄地点写入新照片和视频。你可以在系统「设置」中关闭位置权限。关闭后，原有的位置标签仍会保留。分享前请检查媒体是否包含位置。</p>
+<p>查看已有位置标签的照片或视频时，Duo Cam 可能通过 Apple 的位置服务，使用媒体中的坐标查询地名。即使已关闭新拍摄内容的位置记录，这项查询也可能联网。</p>
+
+<h3>附近设备图传与遥控</h3>
+<p>本地网络权限用于发现和连接兼容设备。开启「摄像端」后，在配对前，附近设备就可能看到系统提供的设备名称和临时发现标识。配对时，设备之间可交换名称和公钥。在兼容连接模式下，App 会将本机身份密钥和已信任设备的公钥保存到本机钥匙串。</p>
+<p>连接后，设备之间会传输实时视频预览、相机与镜头标识、拍摄设置、状态及控制消息。拍摄文件保存在摄像端。开启图传期间，连接中断或返回 App 后，已信任的设备可能自动重连。选择「关闭图传」可结束会话并停止自动重连，已保存的配对信息会保留。</p>
+
+<h3>直播</h3>
+<p>保存直播设置或开始直播时，App 会将服务器地址、串流密钥和直播设置存入本机钥匙串。直播画面及未静音时的声音会发送到你指定的 RTMP 或 RTMPS 服务器，接收方可以是本地设备或第三方平台。开发者不为直播或附近设备图传提供中转服务。</p>
+<p>网络中断后，App 可能尝试重连。切到后台时，App 可能短暂发送静音的待机画面，随后暂停。App 会在本机记录待恢复状态，返回后相机就绪时可能自动恢复直播。轻点「结束直播」可停止推流并取消自动恢复，已保存的直播配置会保留。你可以保存新设置覆盖原配置，也可以在直播平台撤销密钥。已发送的内容由接收设备或直播平台按其隐私和保留规则管理。</p>
+
+<h3>自愿打赏与本机设置</h3>
+<p>五档打赏均为可重复购买的消耗型内购，由 Apple 处理。App 会收到商品和交易信息，并可能将收据发给 Apple 验证。App 在本机保存交易标识、拍摄计数及提示设置，避免重复计入同一笔打赏并调整提醒间隔，也会记住相机设置。打赏不会解锁功能或产生订阅，开发者不会收到你的银行卡资料。</p>
+
+<h3>权限管理与删除</h3>
+<p>你可在设备的「设置」中管理权限。关闭权限可能会限制相关功能。请在系统「照片」App 及「最近删除」中管理保存的照片和视频。删除 Duo Cam 会移除其 App 容器内的数据。系统相册中的媒体、钥匙串项目、系统配对记录以及 Apple 购买历史仍可能保留。Apple 根据自身设置和隐私政策处理购买、iCloud 和系统诊断信息。</p>
+
+<h3>技术支持与本网站</h3>
+<p>如需帮助或对本政策有疑问，请通过 <a href="https://github.com/KevinLGJT/duo-cam-support/issues">GitHub Issues</a> 联系我们。提交的内容公开可见，开发者也可以查看。请勿发布私人照片或视频、位置、密码、串流密钥或付款信息。本网站由 GitHub Pages 托管。网站访问和支持请求适用 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。政策变更将在本页公布，并标明新的生效日期。</p>
 </section>
-<footer>© 2026 Duo Cam · <a href="index.html">Support / 技术支持</a></footer>
+</main>
+<footer>© 2026 Duo Cam <a href="index.html">Support / 技术支持</a></footer>
+</body>
 </html>
